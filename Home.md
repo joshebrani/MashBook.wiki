@@ -5,7 +5,7 @@ Welcome to the MashBook wiki!
 MashBook Live
 
 * [MVP List](https://github.com/joshebrani/MashBook/wiki/MVP-List)
-* Schema
+* [Schema](https://github.com/joshebrani/MashBook/wiki/Schema)
 * Sample State
 * Frontend routes and components
 * Backend routes
