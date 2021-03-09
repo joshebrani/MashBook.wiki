@@ -24,10 +24,14 @@ MashBook, a facebook clone, is a social media application where users can create
 ### 5. Friending
 * Users can add friends.
 * Users can remove friends.
+* Users can accept or reject friend requests
 
 ### 6. News Feed
 * Users will be directed to the news feed after logging in.
 * Users can see the posts and comments of their friends on the news feed.
 
-### 7. Search Users
+### 7. Production README (0.5 Days)
+
+## Bonus
+### 8. Search Users
 * Users can search for other users through a text search bar to see that user's profile
