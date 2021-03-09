@@ -27,7 +27,7 @@ Column Name | Data Type | Details|
 |-----------|-----------|--------|
 id	|integer|	not null, primary key
 body	|text	|not null
-wall_id|	integer|	not null, indexed, foreign key
+wall_id (optional)|	integer|	not null, indexed, foreign key
 post_author_id|	integer	|not null, indexed, foreign key
 created_at	|datetime|	not null
 updated_at	|datetime|	not null
