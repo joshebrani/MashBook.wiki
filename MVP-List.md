@@ -33,5 +33,9 @@ MashBook, a facebook clone, is a social media application where users can create
 ### 7. Production README (0.5 Days)
 
 ## Bonus
-### 8. Search Users
+
+### 8. Nested Comments
+* Users can comment on comments
+
+### 9. Search Users
 * Users can search for other users through a text search bar to see that user's profile
