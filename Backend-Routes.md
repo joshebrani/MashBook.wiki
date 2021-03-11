@@ -22,4 +22,4 @@
 * `DELETE` to `/api/users/:user_id/friends/:friend_id` removes a friendship connection between two users
 ### photos
 * `GET` to `/api/users/:user_id/photos` returns all photos for the specified user
-* `DELETE` to /api/users/:user_id/photos/:id removes a specific picture only if it belongs to the current user
+* `DELETE` to `/api/users/:user_id/photos/:id` removes a specific picture only if it belongs to the current user
