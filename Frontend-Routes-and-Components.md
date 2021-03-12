@@ -2,16 +2,18 @@
 
 * `/`
    - `Splash`
-* `/login`
-   - `Splash`
-* `/signup`
-   - `Splash`
+   - `login`
+   - `signup`
 * `/feed`
    - `NavBar`
    - `PostForm`
-   - `CommentForm`
+   - `PostIndex`
+        - `PostIndexItem`
+               - `CommentForm`
+               - `CommentIndex`
 * `/users/:userId`
    - `UserInformation` - (profile picture, name, cover photo, bio, etc...)
    - `PostForm`
+       - `UserPostIndex`
    - `Photos`
    - `Friends`
