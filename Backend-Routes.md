@@ -6,17 +6,17 @@
 ## API Endpoints
 
 ### users
-* `GET` to `/api/users/:user_id` returns user information for a specified user.
+* `GET` to `/api/users/:id` returns user information for a specified user.
 * `POST` to `/api/users` - sign up.
+* `PATCH` to `/api/users/:id` - edit user information.
 ### session
 * `POST` to /api/session - log in.
 * `DELETE` to /api/session - log out.
 ### posts
 * `GET` to `/api/posts` returns post information that corresponds to the passed `data/params`.
-* `GET` to `/api/posts/:post_id` returns specific post.
 * `POST` to `/api/posts` creates a new post.
-* `PATCH` to `/api/posts/:post_id` edits a specific post.
-* `DELETE` to `/api/posts/:post_id` removes a specific post.
+* `PATCH` to `/api/posts/:id` edits a specific post.
+* `DELETE` to `/api/posts/:id` removes a specific post.
 ### comments
 * `POST` to `/api/comments` - creates a comment
 * `PATCH` to `/api/comments/:id` - edits a comment
