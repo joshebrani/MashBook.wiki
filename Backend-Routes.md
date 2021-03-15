@@ -17,6 +17,10 @@
 * `POST` to `/api/posts` creates a new post.
 * `PATCH` to `/api/posts/:post_id` edits a specific post.
 * `DELETE` to `/api/posts/:post_id` removes a specific post.
+### comments
+* `POST` to `/api/comments` - creates a comment
+* `PATCH` to `/api/comments/:id` - edits a comment
+* `DELETE` to `/api/comments/:id` - removes a comment
 ### friends
 * `GET` to `/api/users/:user_id/friends` returns all friends of a specific user
 * `DELETE` to `/api/users/:user_id/friends/:friend_id` removes a friendship connection between two users
