@@ -20,7 +20,9 @@
 ### friends
 * `GET` to `/api/users/:user_id/friends` returns all friends of a specific user
 * `DELETE` to `/api/users/:user_id/friends/:friend_id` removes a friendship connection between two users
-
+### friend_request
+* `POST` to `/api/requests` send a friend request.
+* `DELETE` to `/api/requests/:id` - delete a friend request
 ## Bonus
 ### photos
 * `GET` to `/api/users/:user_id/photos` returns all photos for the specified user
