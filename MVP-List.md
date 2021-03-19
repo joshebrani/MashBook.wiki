@@ -7,7 +7,7 @@ MashBook, a facebook clone, is a social media application where users can create
 ### 2. New account creation, login, and guest/demo login (2 Days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (creating posts)
+* Users can't use certain features without logging in (seeing the news feed, creating posts, etc.)
 
 ### 3. Posts / Comments (2 Days)
 * Users can create, edit, and delete posts.
